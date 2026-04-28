@@ -1,0 +1,12 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;background:linear-gradient(180deg,#000,#0f1120);color:#fff;}
+.app{height:100vh;display:flex;flex-direction:column;}
+.header{padding:20px;font-size:22px;font-weight:600;}
+.content{flex:1;overflow:auto;padding:10px 15px 100px;display:flex;flex-direction:column;gap:15px;}
+.card{background:rgba(255,255,255,0.06);backdrop-filter:blur(12px);border-radius:20px;padding:15px;border:1px solid rgba(255,255,255,0.08);transition:transform .2s cubic-bezier(.25,.1,.25,1);}
+.card:active{transform:scale(.97);}
+.planning-placeholder{height:200px;display:flex;align-items:center;justify-content:center;opacity:.6;}
+.legend h2{margin-bottom:10px;font-size:18px;}
+.navbar{position:fixed;bottom:20px;left:10px;right:10px;height:70px;background:rgba(255,255,255,0.08);backdrop-filter:blur(20px);border-radius:25px;display:flex;justify-content:space-around;align-items:center;border:1px solid rgba(255,255,255,0.1);}
+.nav-item{font-size:22px;opacity:.5;transition:.2s;}
+.nav-item.active{opacity:1;transform:scale(1.2);}
